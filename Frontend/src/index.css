@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+/* Smooth scroll */
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+
+/* Prevent animation overflow */
+
+section {
+
+  overflow: hidden;
+
+}
