@@ -149,7 +149,7 @@ transition={{delay:0.3}}
 className="text-gray-500 text-base sm:text-lg"
 >
 
-Every act of seva tells a story of hope
+Every act of sewa tells a story of hope
 
 </motion.p>
 

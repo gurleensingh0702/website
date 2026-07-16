@@ -84,7 +84,7 @@ Our Impact
 </h2>
 
 <p className="text-blue-200 mb-16 max-w-2xl mx-auto text-lg">
-Through collective seva and compassion, we continue to uplift communities and bring hope to those in need.
+Through collective sewa and compassion, we continue to uplift communities and bring hope to those in need.
 </p>
 
 <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-8">

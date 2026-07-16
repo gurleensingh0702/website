@@ -10,39 +10,39 @@ export default function OurTeam(){
 const founders = [
 
 {
-name:"Member name",
-role:"Founder & President",
+name:"Sr. Khem singh lamba",
+role:"President",
 image:"/images/team/member1.jpg"
 
 },
 
 {
-name:"Member Name",
+name:"Ashwani Chopra",
 role:"Vice President",
 image:"/images/team/member2.jpg"
 },
 
 {
-name:"Member Name",
-role:"Secretary",
+name:"Adv Manmeet Singh Gulati",
+role:"Legal Advisor",
 image:"/images/team/member3.jpg"
 },
 
 {
-name:"Member Name",
-role:"Treasurer",
+name:"Dr Rahul Prabhakar",
+role:"Joint Secretary",
 image:"/images/team/member4.jpg"
 },
 
 {
-name:"Member Name",
+name:"Jaspreet Singh Lamba",
 role:"Coordinator",
 image:"/images/team/member5.jpg"
 },
 
 {
-name:"Member Name",
-role:"Operations Head",
+name:"Gurleen Singh",
+role:"Communication Member",
 image:"/images/team/member6.jpg"
 },
 
@@ -277,7 +277,7 @@ The pillars who laid the foundation of Kaaraj Safal Hoye.
 
 <h2 className="text-3xl font-semibold text-gray-800 mb-4">
 
-Together in Seva
+Together in Sewa
 
 </h2>
 

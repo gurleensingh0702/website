@@ -68,21 +68,6 @@ export default function OurStory() {
 
         {/* GURDWARA */}
         <section className="py-24 px-6 md:px-20 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <motion.div {...fadeUp}>
-            <div className="w-12 h-[2px] bg-orange-500 mb-6"></div>
-            <h2 className="text-3xl md:text-4xl font-serif font-medium mb-6">
-              Service to Community
-            </h2>
-            <p className="text-lg text-gray-700 leading-8 hover:text-gray-900 transition">
-              He was a founding member of Gurdwara Bebe Nanki Ji and served as Treasurer for nearly 40 years.
-            </p>
-            <p className="text-lg text-gray-700 leading-8 mt-4 hover:text-gray-900 transition">
-              His honesty and integrity made him a respected figure.
-            </p>
-            <p className="text-lg text-gray-700 leading-8 mt-4 hover:text-gray-900 transition">
-             He was known for his humble nature and selfless service.
-            </p>
-          </motion.div>
 
           <motion.img 
             src="/images/gurdwara.jpg" 
@@ -90,6 +75,27 @@ export default function OurStory() {
             className="rounded-2xl shadow-md hover:scale-105 transition duration-500" 
             {...fadeUp} 
           />
+
+          <motion.div {...fadeUp}>
+            <div className="w-12 h-[2px] bg-orange-500 mb-6"></div>
+
+            <h2 className="text-3xl md:text-4xl font-serif font-medium mb-6">
+              Service to Community
+            </h2>
+
+            <p className="text-lg text-gray-700 leading-8 hover:text-gray-900 transition">
+              He was a founding member of Gurdwara Bebe Nanki Ji and served as Treasurer for nearly 40 years.
+            </p>
+
+            <p className="text-lg text-gray-700 leading-8 mt-4 hover:text-gray-900 transition">
+              His honesty and integrity made him a respected figure.
+            </p>
+
+            <p className="text-lg text-gray-700 leading-8 mt-4 hover:text-gray-900 transition">
+              He was known for his humble nature and selfless service.
+            </p>
+          </motion.div>
+
         </section>
 
         {/* SON */}

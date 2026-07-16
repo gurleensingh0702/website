@@ -4,7 +4,7 @@ export default function ImpactCounter(){
 
 const stats = [
 
-{ number:"500+", label:"Children Helped" },
+{ number:"100+", label:"Children Helped" },
 { number:"2000+", label:"Meals Served" },
 { number:"150+", label:"Volunteers" },
 { number:"50+", label:"Events" }
@@ -29,7 +29,7 @@ Our Impact
 </h2>
 
 <p className="text-indigo-200 max-w-xl mx-auto text-lg">
-Every act of seva creates meaningful change in communities and lives.
+Every act of sewa creates meaningful change in communities and lives.
 </p>
 
 </div>

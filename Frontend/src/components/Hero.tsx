@@ -142,7 +142,7 @@ Serving Humanity
 
 <span className="block text-red-500">
 
-With Love & Seva
+With Love & Sewa
 
 </span>
 
@@ -163,7 +163,7 @@ className="mt-8 text-white text-lg max-w-2xl"
 
 >
 
-Together we serve society through Langar Seva,
+Together we serve society through Langar Sewa,
 
 Medical Camps and Education Support.
 

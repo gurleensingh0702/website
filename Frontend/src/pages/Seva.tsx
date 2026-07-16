@@ -10,8 +10,8 @@ export default function Seva(){
 const seva = [
 
 {
-title:"Grocery Seva",
-desc:"Through our grocery seva, we support families facing hardship by providing essential ration supplies. This effort ensures dignity, stability, and hope for those navigating difficult times.",
+title:"Grocery Sewa",
+desc:"Through our grocery sewa, we support families facing hardship by providing essential ration supplies. This effort ensures dignity, stability, and hope for those navigating difficult times.",
 image:"/images/seva/grocery.jpg"
 },
 
